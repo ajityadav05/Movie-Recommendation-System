@@ -2,6 +2,8 @@ pandas
 numpy
 matplotlib
 seaborn
-ipywidgets
-Ipython
+scikit-learn
 plotly
+sentence-transformers
+
+-e .
